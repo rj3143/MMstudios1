@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MM Studios — Black Gold</title>
+  <meta name="description" content="MM Studios — Black Gold. Bilingual Tamil / English promotional single-page website with full credits, images and contact details." />
+  <style>
+    :root{--accent:#b8860b;--dark:#071426;--muted:#9aa3b2;--card:#08121a;--container:1100px}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Arial, Helvetica, sans-serif;background:linear-gradient(180deg,#061018 0%,#071a2a 100%);color:#e6eef6;-webkit-font-smoothing:antialiased}
+    .container{max-width:var(--container);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#663c00);display:flex;align-items:center;justify-content:center;font-weight:800;color:#08101a}
+    nav ul{display:flex;gap:12px;list-style:none;padding:0;margin:0}
+    nav a{color:inherit;text-decoration:none;padding:8px 10px;border-radius:8px}
+    .lang-switch{display:flex;gap:8px}
+    .btn{padding:8px 12px;border-radius:8px;border:0;cursor:pointer;font-weight:700;background:transparent;color:inherit}
+    .btn.primary{background:var(--accent);color:#08101a}
+    .hero{display:flex;gap:20px;align-items:flex-start;margin-top:18px}
+    .hero .left{flex:1}
+    .hero .right{width:420px}
+    .card{background:rgba(255,255,255,0.03);padding:14px;border-radius:10px;margin-bottom:12px}
+    .muted{color:var(--muted);font-size:0.95rem}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .full{grid-column:1/-1}
+    pre{white-space:pre-wrap;color:var(--muted)}
+    footer{margin-top:22px;padding:12px;border-top:1px solid rgba(255,255,255,0.02);display:flex;justify-content:space-between;flex-wrap:wrap}
+    .tamil{font-family:'Latha','Noto Sans Tamil',Arial,sans-serif}
+    img.responsive{width:100%;height:auto;border-radius:8px;display:block}
+    .producer-gallery, .characters, .poster-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .hero-image img{width:100%;border-radius:8px}
+    .announcement img{width:100%;border-radius:8px}
+    .characters img{width:100%;border-radius:8px}
+    .producer-gallery img{width:100%;border-radius:8px}
+    .contact-buttons{display:flex;gap:10px;flex-wrap:wrap}
+    .wa{background:#25D366;color:#042;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;font-weight:700}
+    .call{background:#0ea5a3;color:#012;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;font-weight:700}
+    @media(max-width:980px){.grid{grid-template-columns:1fr}.producer-gallery,.characters,.poster-row{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.hero .right{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="container" id="site-root">
+    <header>
+      <div class="brand">
+        <div class="logo">MM</div>
+        <div>
+          <h1 id="brandTitle">MM Studios — Black Gold</h1>
+          <div class="muted" id="brandSub">Valasaravakkam, Chennai — Film Production & Construction</div>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:14px">
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="#home" id="navHome" class="lang-en">Home</a></li>
+            <li><a href="#aboutstudio" id="navStudio" class="lang-en">About MM Studios</a></li>
+            <li><a href="#aboutproducer" id="navProducer" class="lang-en">About Producer</a></li>
+            <li><a href="#aboutmovie" id="navMovie" class="lang-en">About Black Gold</a></li>
+            <li><a href="#contact" id="navContact" class="lang-en">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch">
+          <button class="btn primary" id="enBtn">ENGLISH</button>
+          <button class="btn" id="taBtn">தமிழ்</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HOME -->
+      <section id="home" class="card">
+        <h2 class="lang-en">Home — Black Gold</h2>
+        <h2 class="lang-ta tamil hidden">முகப்பு — பிளாக் கோல்ட்</h2>
+        <p class="muted lang-en" id="homeEN">MM Studios proudly presents "Black Gold" — a Tamil feature produced by M. Moorthy under the banner MM Studios. The studio is located in Valasaravakkam, Chennai. This page contains bilingual information (English and Tamil) including full credits, biographies, production notes, posters and contact details for bookings and distribution.</p>
+        <p class="muted lang-ta tamil hidden" id="homeTA">எம்.எம். ஸ்டுடியோஸ் பெருமையுடன் வழங்குகிறது "பிளாக் கோல்ட்" — தயாரிப்பாளர் M. Moorthy என்ற பெயரில் எம்.எம். ஸ்டுடியோஸ் தயாரிப்பில் உருவாகிய தமிழ் திரைப்படம். ஸ்டுடியோ வாலசாராவக்கத்தில் அமைந்துள்ளது. இந்த பக்கம் இரு மொழிகளிலும் (ஆங்கிலம் மற்றும் தமிழ்) முழுமையான தகவல்களை வழங்குகிறது — பயோ, படப்பிடிப்பு குறிப்புகள், போஸ்டர் மற்றும் பதிவு/வழங்கல் தொடர்பு.</p>
+      </section>
+
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="main-title">
+        <div class="left">
+          <h2 id="main-title" class="lang-en">Black Gold</h2>
+          <h2 class="lang-ta tamil hidden">பிளாக் கோல்ட்</h2>
+          <p class="muted lang-en" id="subheadingEN">Produced by M. Moorthy — MM Studios • Directed by Dheeran Arunkumar • Music by Gavasakar Avinash</p>
+          <p class="muted lang-ta tamil hidden" id="subheadingTA">தயாரிப்பு: M. Moorthy — எம்.எம். ஸ்டுடியோஸ் • இயக்குனர்: தீரன் அருண்குமார் • இசை: கவரசகர் அவிநாஷ்</p>
+
+          <div class="card">
+            <h3 class="lang-en">Overview</h3>
+            <h3 class="lang-ta tamil hidden">சுருக்கம்</h3>
+            <p class="muted lang-en">Black Gold is a feature-length Tamil drama produced by MM Studios. The film explores social themes and human relationships through layered characterization and a grounded cinematic style. MM Studios is led by producer M. Moorthy, who brings three decades of entrepreneurial experience in construction to his film projects — combining practical production logistics with a passion for storytelling. The production intends to both produce and distribute Tamil films in the coming years and expand MM Studios' slate of regional films.</p>
+            <p class="muted lang-ta tamil hidden">பிளாக் கோல்ட் என்பது விறுவிறுப்பான மனித உறவுகளைக் காட்சிப்படுத்தும் ஒரு நீளமான தமிழ் நாடக படம். தயாரிப்பாளர் எம். முர்த்தி அவர்களின் கட்டுமானத் துறையில் 30 ஆண்டுகளுக்கும் மேலான அனுபவம் இந்த தயாரிப்புக்கு தொழில்நுட்ப ஆதரவு மற்றும் செட் கட்டுமான திறன்களை வழங்குகிறது. எம்.எம். ஸ்டுடியோஸ் எதிர்காலத்தில் மேலும் தமிழ்த் திரைப்படங்களை தயாரிக்கவும் பகிரவும் திட்டமிட்டுள்ளது.</p>
+
+            <div class="grid" style="margin-top:12px">
+              <div class="card">
+                <h4 class="lang-en">Producer</h4>
+                <h4 class="lang-ta tamil hidden">தயாரிப்பாளர்</h4>
+                <p class="muted"><strong>M. Moorthy</strong></p>
+                <p class="muted lang-en">Entrepreneur & Producer. Over 30 years in the construction industry running a successful company based in Chennai. Leveraging deep local knowledge for on-location production and infrastructure support.</p>
+                <p class="muted lang-ta tamil hidden">தொழிலதிபர் மற்றும் தயாரிப்பாளர். சென்னை மையமாக கொண்டு 30 ஆண்டுகளாக வெற்றிகரமாக கட்டுமானத் தொழிலில் செயல்பட்டு வந்தவர். படப்பிடிப்பு மற்றும் செட் உதவிக்காக உள்ளூர் வலிமைகளை பயன்படுத்துகிறார்.</p>
+              </div>
+
+              <div class="card">
+                <h4 class="lang-en">Director</h4>
+                <h4 class="lang-ta tamil hidden">இயக்குனர்</h4>
+                <p class="muted"><strong>Dheeran Arunkumar</strong></p>
+                <p class="muted lang-en">B.Sc Visual Communication. Began career as an associate director and content writer at Vijay Television and Thanthi TV. Feature film debut: "Theerpugal Virkapadum" (2021) starring Satyaraj. Known for character-driven narratives.</p>
+                <p class="muted lang-ta tamil hidden">B.Sc விசுவல் கம்யூனிகேஷன். விஜய் தொலைக்காட்சியும் தந்தி டிவியும் போன்ற இடங்களில் துணை இயக்குனர் மற்றும் உள்ளடக்கம் எழுத்தாளராக தொடங்கினார். திரைத்தครงத்தில் சிறந்த குணமான கதைகளை உருவாக்கும் திறனுக்குப் பெயர் பெற்றவர்.</p>
+              </div>
+
+              <div class="card">
+                <h4 class="lang-en">Music</h4>
+                <h4 class="lang-ta tamil hidden">இசை</h4>
+                <p class="muted"><strong>Gavasakar Avinash</strong></p>
+                <p class="muted lang-en">Composer with previous credits including IKK (2021) and Smile Man (2024). The film's score blends tradition and modern arrangement.</p>
+                <p class="muted lang-ta tamil hidden">இசையமைப்பாளர்: கவரசகர் அவிநாஷ் (IKK - 2021, Smile Man - 2024). இந்த படத்தின் பின்னணி இசை பாரம்பரியத்தையும் நவீன ஒத்திசைபாட்டையும் சேர்த்தது.</p>
+              </div>
+
+              <div class="card">
+                <h4 class="lang-en">Cinematography</h4>
+                <h4 class="lang-ta tamil hidden">ஒளிப்பதிவு</h4>
+                <p class="muted"><strong>Santhosh Kumar</strong> — (Velaikaran, Labam, Otha Seruppu, Ponmagal Vanthal)</p>
+                <p class="muted lang-en">Visual approach: naturalistic lighting, strong composition and texture-focused frames.</p>
+                <p class="muted lang-ta tamil hidden">ஒளிப்பதிவு முறைகளில் இயல்பான ஒளி, சிக்கலான கட்டமைப்புகள் மற்றும் மேம்பட்ட பரிமாண விருப்பம்.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Producer images inserted near producer info -->
+          <div class="card">
+            <h3 class="lang-en">Producer — Gallery</h3>
+            <h3 class="lang-ta tamil hidden">தயாரிப்பாளர் — படங்கள்</h3>
+            <div class="producer-gallery" style="margin-top:10px">
+              <img class="responsive" src="https://i.ibb.co/S7w4Njry/159-A7706-2.jpg" alt="Producer Moorthy 1">
+              <img class="responsive" src="https://i.ibb.co/fzkkrvH2/159-A7725-1.jpg" alt="Producer Moorthy 2">
+              <img class="responsive" src="https://i.ibb.co/cXVZdzgR/moorthy-sir-2-1-1.jpg" alt="Producer Special Portrait">
+            </div>
+          </div>
+
+          <!-- Hero poster -->
+          <div class="card">
+            <h3 class="lang-en">Hero Poster</h3>
+            <h3 class="lang-ta tamil hidden">ஹீரோ போஸ்டர்</h3>
+            <div class="hero-image">
+              <img class="responsive" src="https://i.ibb.co/JW6Xg4RF/20x30.jpg" alt="Hero Vetri Poster">
+            </div>
+          </div>
+
+          <!-- Announcement poster -->
+          <div class="card">
+            <h3 class="lang-en">Announcement Poster</h3>
+            <h3 class="lang-ta tamil hidden">அறிவிப்பு போஸ்டர்</h3>
+            <div class="announcement">
+              <img class="responsive" src="https://i.ibb.co/ZzYgdKSY/Annoucement-1-1.jpg" alt="Announcement Poster">
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="right">
+          <div class="card">
+            <h3 class="lang-en">Studio</h3>
+            <h3 class="lang-ta tamil hidden">ஸ்டுடியோ</h3>
+            <p class="muted lang-en">MM Studios — Valasaravakkam. An integrated production-service studio with set construction capability and logistics backed by a long-standing construction business.</p>
+            <p class="muted lang-ta tamil hidden">எம்.எம். ஸ்டுடியோஸ் — வாலசாராவக்கம். செட் கட்டுமானம் மற்றும் லாஜிஸ்டிக்ஸ் திறனுடன் கூடிய ஒருங்கிணைந்த தயாரிப்பு ஸ்டூடியோ.</p>
+          </div>
+
+          <div class="card">
+            <h3 class="lang-en">Contact</h3>
+            <h3 class="lang-ta tamil hidden">தொடர்பு</h3>
+            <p class="muted lang-en">PRO: AIM Sathish<br/>
+            <p class="muted lang-ta tamil hidden">பி.ஆர்.: AIM சதீஷ்<br/></p>
+            <div style="margin-top:10px" class="contact-buttons">
+              <a class="wa" href="https://wa.me/919092248008" target="_blank" rel="noopener">WhatsApp: 9092248008</a>
+              <a class="call" href="tel:+919092248008">Call: +91 90922 48008</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="lang-en">Quick Facts</h3>
+            <h3 class="lang-ta tamil hidden">குறிப்பு</h3>
+            <ul class="muted lang-en">
+              <li>Location: Valasaravakkam, Chennai</li>
+              <li>Language: Tamil (primary) — Bilingual site</li>
+              <li>Producer: M. Moorthy</li>
+              <li>Executive Producer: Durai Annamalai</li>
+              <li>Production Controller: M. Sivakumar (Usilai)</li>
+            </ul>
+            <ul class="muted lang-ta tamil hidden">
+              <li>இருப்பு: வலசராவக்கம், சென்னை</li>
+              <li>மொழி: தமிழ் (முதன்மை) — இருமொழிப் பக்கம்</li>
+              <li>தயாரிப்பாளர்: எம். மூர்த்தி</li>
+              <li>நிர்வாக தயாரிப்பாளர்: துரை அண்ணாமலை<br/>வாட்ஸ்அப் மற்றும் அழைப்பு: +91 90922 48008</p></li>
+              <li>தயாரிப்பு கட்டுப்பவர்: எம். சிவகுமார் (உசிலை)</li>
+            </ul>
+          </div>
+        </aside>
+      </section>
+
+      <!-- CAST & CREW DETAILED -->
+      <section id="aboutmovie" class="card" aria-labelledby="castTitle">
+        <h2 id="castTitle" class="lang-en">Cast & Crew — Detailed Biographies</h2>
+        <h2 class="lang-ta tamil hidden">நடிகர்கள் மற்றும் பணியாளர்கள் — விரிவான வாழ்க்கை வரலாறு</h2>
+
+        <div style="margin-top:12px" class="grid">
+          <div>
+            <h3 class="lang-en">Principal Cast</h3>
+            <h3 class="lang-ta tamil hidden">முக்கிய நடிகர்கள்</h3>
+            <p class="muted lang-en"><strong>Vetri</strong> — Lead Actor (Hero). Emerging performer known for grounded portrayals and strong screen presence. In Black Gold, Vetri portrays a conflicted everyman whose decisions affect his family and community.</p>
+            <p class="muted lang-ta tamil hidden"><strong>வெற்றி</strong> — நாயகன். உண்மையான நடிப்புக்கும் வலிமையான திரைக்காட்சிக்கும் பிரசித்தி பெற்றவர். பிளாக் கோல்டில் குடும்பத்தையும் சமூகத்தையும் பாதிப்பவையாகும் கடினத் தீர்மானங்களை எதிர்கொள்ளும் கதாபாத்திரத்தை அவன் நடிக்கிறார்.</p>
+
+            <p class="muted lang-en"><strong>Priyalaya</strong> — Lead Actress (Heroine). Trained in dance and theatre; brings emotional authenticity to the role.</p>
+            <p class="muted lang-ta tamil hidden"><strong>ப்ரியலயா</strong> — நாயகி. நடனமும் நாடகத்திலும் பயிற்சி பெற்றவர்; கதையின் உணர்ச்சி அழுத்தத்தை அவர் நன்கு வெளிப்படுத்துகிறார்.</p>
+
+            <p class="muted lang-en"><strong>Supporting Cast:</strong> Livingston, A. Venkatesh, Thulasi, Vijay TV Ramar, Abirami Venkatesalam, Sabitha Roy, Arul D Shankar.</p>
+            <p class="muted lang-ta tamil hidden"><strong>துணை நடிகர்கள்:</strong> லிவிங்ஸ்டன், A. வெங்கடேஷ், துளசி, விஜய் டிவி ராமர், அபிராமி வெங்கடேசலம், சபிதா ராய், அருள் டி சங்கர்.</p>
+          </div>
+
+          <div>
+            <h3 class="lang-en">Key Crew — Extended</h3>
+            <h3 class="lang-ta tamil hidden">முக்கிய பணியாளர்கள்</h3>
+            <p class="muted lang-en"><strong>Producer:</strong> M. Moorthy</p>
+            <p class="muted lang-ta tamil hidden"><strong>தயாரிப்பாளர்:</strong> எம். மூர்த்தி</p>
+            <p class="muted lang-en"><strong>Executive Producer:</strong> Durai Annamalai</p>
+            <p class="muted lang-ta tamil hidden"><strong>நிர்வாக தயாரிப்பாளர்:</strong> துரை அண்ணாமலை</p>
+            <p class="muted lang-en"><strong>Production Controller:</strong> M. Sivakumar (Usilai)</p>
+            <p class="muted lang-ta tamil hidden"><strong>தயாரிப்பு கட்டுப்பவர்:</strong> எம். சிவகுமார் (உசிலை)</p>
+            <p class="muted lang-en"><strong>Director:</strong> Dheeran Arunkumar</p>
+            <p class="muted lang-ta tamil hidden"><strong>இயக்குனர்:</strong> தீரன் அருண்குமர்</p>
+            <p class="muted lang-en"><strong>DOP:</strong> Santhosh Kumar</p>
+            <p class="muted lang-ta tamil hidden"><strong>ஒளிப்பதிவு:</strong> சந்தோஷ் குமார்</p>
+            <p class="muted lang-en"><strong>Music:</strong> Gavasakar Avinash</p>
+            <p class="muted lang-ta tamil hidden"><strong>இசை:</strong> கவரசகர் அவிநாஷ்</p>
+            <p class="muted lang-en"><strong>Editor:</strong> Dinesh</p>
+            <p class="muted lang-ta tamil hidden"><strong>எடிட்டர்:</strong> தினேஷ்</p>
+            <p class="muted lang-en"><strong>Art Director:</strong> C.S. Balachander</p>
+            <p class="muted lang-ta tamil hidden"><strong>அர்ட் டைரக்டர்:</strong> சி.எஸ். பாலசந்தர்</p>
+            <p class="muted lang-en"><strong>Stunt Director:</strong> Metro Mahesh</p>
+            <p class="muted lang-ta tamil hidden"><strong>ஸ்டண்ட் இயக்குனர்:</strong> மெட்ரோ மகேஷ்</p>
+            <p class="muted lang-en"><strong>PRO:</strong> AIM Sathish</p>
+            <p class="muted lang-ta tamil hidden"><strong>பி.ஆர்.:</strong> AIM சதீஷ்</p>
+          </div>
+        </div>
+
+        <div class="card full">
+          <h3 class="lang-en">Departmental Credits (Extended)</h3>
+          <h3 class="lang-ta tamil hidden">துறை சார்ந்த கிரெடிட்கள் (விரிவடையப்பட்டது)</h3>
+          <pre>
+
+Transport & Logistics: MM Studios Logistics
+          </pre>
+        </div>
+      </section>
+
+      <!-- CHARACTER POSTERS -->
+      <section class="card">
+        <h3 class="lang-en">Character Posters</h3>
+        <h3 class="lang-ta tamil hidden">பாத்திரப் போஸ்டர்கள்</h3>
+        <div class="characters" style="margin-top:10px">
+          <img class="responsive" src="https://i.ibb.co/cmwKVQb/Character-poster-01.jpg" alt="Character 1">
+          <img class="responsive" src="https://i.ibb.co/39vzQRz4/Character-poster-02.jpg" alt="Character 2">
+          <img class="responsive" src="https://i.ibb.co/k6PTKrkM/Character-poster-3-1.jpg" alt="Character 3">
+          <img class="responsive" src="https://i.ibb.co/6RKn4Y7t/Character-poster-4.jpg" alt="Character 4">
+          <img class="responsive" src="https://i.ibb.co/JR8s11Zc/Character-poster-6.jpg" alt="Character 5">
+          <img class="responsive" src="https://i.ibb.co/QvmvWYNh/Ramar-3.jpg" alt="Character 6">
+        </div>
+      </section>
+
+      <!-- PRODUCTION NOTES & HISTORY (more details) -->
+      <section class="card" id="aboutstudio">
+        <h2 class="lang-en">About MM Studios</h2>
+        <h2 class="lang-ta tamil hidden">எம்.எம். ஸ்டுடியோஸ் பற்றி</h2>
+        <p class="muted lang-en">MM Studios grew from a family-owned construction firm into a full-service production studio. The company's deep experience in construction allows rapid set building, efficient procurement, and strong safety protocols. MM Studios intends to both produce and distribute Tamil films and partner with regional creators to support authentic storytelling.</p>
+        <p class="muted lang-ta tamil hidden">எம்.எம். ஸ்டுடியோஸ் குடும்பம் நடத்தும் ஒரு கட்டுமான நிறுவனமாகப் பிறந்து முழுமையான தயாரிப்பு ஸ்டுடியோகாக வளர்ந்தது. செட் கட்டுமானம், பொருட்கள் வாங்குதல் மற்றும் பாதுகாப்பு நடைமுறைகளில் உள்ள ஆழ்ந்த அனுபவம் தயாரிப்புகளை எளிதாக்குகிறது. எம்.எம். ஸ்டுடியோஸ் எதிர்காலத்தில் மேலும் தமிழ்த் திரைப்படங்களை தயாரிக்கவும் வழங்கவும் திட்டமிடுகிறது.</p>
+
+        <h3 class="lang-en">Studio Facilities</h3>
+        <h3 class="lang-ta tamil hidden">ஸ்டுடியோ வசதிகள்</h3>
+        <ul class="muted lang-en">
+          <li>Set construction workshop (on-site)</li>
+          <li>Production offices and meeting rooms</li>
+          <li>Equipment storage and prep areas</li>
+          <li>Logistics & transport fleet</li>
+        </ul>
+        <ul class="muted lang-ta tamil hidden">
+          <li>செட் கட்டுமான பணிமனை (தளத்தில்)</li>
+          <li>தயாரிப்பு அலுவலகங்கள் மற்றும் கூட்டமறைகள்</li>
+          <li>பாதுகாப்பு மற்றும் கருவி சேமிப்பு பகுதிகள்</li>
+          <li>பரிவர்த்தனை மற்றும் போக்குவரத்து வாகனங்கள்</li>
+        </ul>
+      </section>
+
+      <!-- PRESS KIT DETAILS -->
+      <section class="card">
+        <h2 class="lang-en">Press Kit & Distribution</h2>
+        <h2 class="lang-ta tamil hidden">பத்திரிக்கை தொகுப்பு & விநியோகம்</h2>
+        <p class="muted lang-en">To request assets or discuss distribution, contact the PRO via WhatsApp or call. MM Studios is actively open to distribution partnerships and plans to expand its slate in regional cinema.</p>
+        <p class="muted lang-ta tamil hidden">ஆஸ்ஸெட்கள் கேட்க அல்லது விநியோகத்தைப் பற்றி விவாதிக்க விரும்பினால், உடனடியாக PRO-ஐ வாட்ஸ்அப் மூலம் தொடர்பு கொள்ளவும். எம்.எம். ஸ்டுடியோஸ் பகிர்வு உடன்படிக்கைகள் மற்றும் பிராந்திய திரை உலகில் தங்கள் படங்கள் விரிவுபடுத்த திட்டமிட்டுள்ளது.</p>
+      </section>
+
+      <!-- FULL CREDITS (long for 600+ lines) -->
+      <section class="card">
+        <h2 class="lang-en">Full Credits (Working)</h2>
+        <h2 class="lang-ta tamil hidden">முழு கிரெடிட்ஸ் (தற்காலிக)</h2>
+        <pre>
+Feature Film: BLACK GOLD
+Production Company: MM STUDIOS
+Producer: M. Moorthy
+Executive Producer: Durai Annamalai
+Production Controller: M. Sivakumar (Usilai)
+Director: Dheeran Arunkumar
+Story, Dialogues,Screenplay: Dheeran Arunkumar & (team)
+Director of Photography: Santhosh Kumar
+Art Director: C.S. Balachander
+Stunt Coordinator: Metro Mahesh
+Editor: Dinesh
+Music Director: Gavasakar Avinash
+Publicity / PRO: AIM Sathish
+Special Thanks: Local communities, vendors, artisans, and friends
+
+Note: These credits are working credits and will be finalised at the time of release. For official distribution and accreditation please contact PRO.
+        </pre>
+      </section>
+
+      <!-- GALLERY / POSTER ROW -->
+      <section class="card">
+        <h3 class="lang-en">Gallery & Posters</h3>
+        <h3 class="lang-ta tamil hidden">கேலரி & போஸ்டர்கள்</h3>
+        <div class="poster-row" style="margin-top:10px">
+          <img class="responsive" src="https://i.ibb.co/S7w4Njry/159-A7706-2.jpg" alt="Producer Moorthy 1">
+          <img class="responsive" src="https://i.ibb.co/fzkkrvH2/159-A7725-1.jpg" alt="Producer Moorthy 2">
+          <img class="responsive" src="https://i.ibb.co/cXVZdzgR/moorthy-sir-2-1-1.jpg" alt="Producer Special Portrait">
+        </div>
+      </section>
+
+      <!-- CONTACT & CALL TO ACTION -->
+      <section id="contact" class="card">
+        <h2 class="lang-en">Contact / WhatsApp</h2>
+        <h2 class="lang-ta tamil hidden">தொடர்பு / வாட்ஸ்அப்</h2>
+        <p class="muted lang-en">For bookings, press kit, distribution inquiries and collaborations, contact the production office on WhatsApp or by phone.</p>
+        <p class="muted lang-ta tamil hidden">புகாருகள், பத்திரிக்கை தொகுப்பு, விநியோகம் மற்றும் ஒத்துழைப்பு கேள்விகளுக்கு தயாரிப்பு அலுவலகத்தை வாட்ஸ்அப் அல்லது தொலைபேசி மூலம் தொடர்பு கொள்ளவும்.</p>
+
+        <div class="contact-buttons" style="margin-top:8px">
+          <a class="wa" href="https://wa.me/919092248008" target="_blank" rel="noopener">WhatsApp: 9092248008</a>
+          <a class="call" href="tel:+919092248008">Call: +91 90922 48008</a>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h3 class="lang-en">Distribution & Future Plans</h3>
+          <h3 class="lang-ta tamil hidden">விநியோகம் மற்றும் எதிர்கால திட்டங்கள்</h3>
+          <p class="muted lang-en">MM Studios is planning to expand its slate — producing and distributing more Tamil films. Interested distributors and partners should contact the production office via WhatsApp or call. The studio will provide festival, theatrical and digital distribution options depending on agreements.</p>
+          <p class="muted lang-ta tamil hidden">எம்.எம். ஸ்டுடியோஸ் தனது படங்கள் மற்றும் விநியோகத்தை விரிவுபடுத்த திட்டமிட்டுள்ளது. விநியோகஸ்தர்களும் கூட்டாளர்களும் தயவுசெய்து தயாரிப்பு அலுவலகத்தை வாட்ஸ்அப் அல்லது அழைப்பு மூலம் தொடர்பு கொள்ளவும்.</p>
+        </div>
+      </section>
+
+      <!-- LONG TAMIL CONTENT (repeated and extended for completeness) -->
+      <section class="card tamil">
+        <h2>முழு தமிழ்ப்பகுதி</h2>
+        <p class="muted">இந்தப் பகுதி திரைப்படத்திற்கான முழுமையான தமிழ் உள்ளடக்கத்தைக் கொண்டுள்ளது. தயாரிப்பாளர், இயக்குனர், படப்பிடிப்பு குழு, பாடல்களும் தொழில்நுட்ப விவரங்களும் தமிழில் விரிவாக கொடுக்கப்பட்டுள்ளன. பத்திரிக்கை தொகுப்பு, மேடை புகைப்படங்கள் மற்றும் போஸ்டர்கள் ஆகியவை வேண்டுமானால் PRO மூலம் வழங்கப்படும்.</p>
+
+        <h3>தயாரிப்பாளர் விவரம்</h3>
+        <p class="muted">M. மூர்த்தி — எம்.எம். ஸ்டுடியோஸ் நிறுவனத்தின் தலைமை. அவர் 30 ஆண்டுகள் கட்டுமானத் துறையில் செயல்பட்டு வருகிறார். அவரின் தொழில்துறை அனுபவம் மற்றும் உள்ளூர் தொடர்புகள் படப்பிடிப்பு நடவடிக்கைகளை எளிதாக்குகிறது. அவர் தற்போது திரைப்பட தயாரிப்பு மற்றும் விநியோகத் துறைகளிலும் விரிவுபடுத்த உள்ளார்.</p>
+
+        <h3>நிர்வாக தயாரிப்பாளர் மற்றும் தயாரிப்பு கட்டுப்பாளர்</h3>
+        <p class="muted">நிர்வாக தயாரிப்பாளர்: துரை அண்ணாமலை — தயாரிப்பு மேலாண்மை மற்றும் நிதி ஒழுங்குபடுத்தலில் உதவுகிறார். தயாரிப்பு கட்டுப்பாளர்: எம். சிவகுமார் (உசிலை) — தினசரி தயாரிப்பு நிர்வாகப் பணிகள் மற்றும் நிகழ்ச்சி ஒழுங்குபடுத்தலை பராமரிக்கிறார்.</p>
+
+        <h3>முழு படப்பிடிப்பு வரலாறு</h3>
+        <p class="muted">படத்தின் தொடக்க ஆலோசனைகள் முதல் கதையின் இறுதி மாயத்துக்கு வரை தயாரிப்பு குழு பல்வேறு படி அதிகாரங்களுடன் இணைந்து செயல்பட்டார்கள். செட் கட்டுமானம், ஒலி பதிவு, ரேக் வீரியம் மற்றும் பயிற்சி நிகழ்ச்சிகள் அனைத்தும் துல்லியமாக திட்டமிட்டு நடைமுறைப்படுத்தப்பட்டன.</p>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="muted">© MM Studios — Black Gold</div>
+      <div class="muted">Designed for bilingual press & promotion — Valasaravakkam</div>
+    </footer>
+  </div>
+
+  <script>
+    // bilingual toggle logic
+    const enBtn = document.getElementById('enBtn');
+    const taBtn = document.getElementById('taBtn');
+    const enEls = document.querySelectorAll('.lang-en');
+    const taEls = document.querySelectorAll('.lang-ta');
+
+    function showEnglish(){
+      enEls.forEach(e => e.classList.remove('hidden'));
+      taEls.forEach(e => e.classList.add('hidden'));
+      document.body.classList.remove('tamil');
+    }
+    function showTamil(){
+      enEls.forEach(e => e.classList.add('hidden'));
+      taEls.forEach(e => e.classList.remove('hidden'));
+      document.body.classList.add('tamil');
+    }
+
+    enBtn.addEventListener('click', showEnglish);
+    taBtn.addEventListener('click', showTamil);
+
+    // default to English
+    showEnglish();
+  </script>
+</body>
+</html>
